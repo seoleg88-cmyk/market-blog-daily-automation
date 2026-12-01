@@ -1,88 +1,88 @@
 {
-  "collected_at": "2026-11-30T11:56:02.521161+09:00",
+  "collected_at": "2026-12-01T19:08:54.837507+09:00",
   "us_market": {
     "S&P500": {
       "name": "S&P 500",
-      "date": "2026-11-27",
-      "close": 7297.49,
-      "previous_close": 7182.78,
-      "change": 114.71,
-      "change_percent": 1.6,
+      "date": "2026-11-30",
+      "close": 7344.73,
+      "previous_close": 7297.49,
+      "change": 47.24,
+      "change_percent": 0.65,
       "is_incomplete_session": false
     },
     "NASDAQ": {
       "name": "NASDAQ",
-      "date": "2026-11-27",
-      "close": 24129.5,
-      "previous_close": 23585.8,
-      "change": 543.7,
-      "change_percent": 2.31,
+      "date": "2026-11-30",
+      "close": 24479.21,
+      "previous_close": 24129.5,
+      "change": 349.71,
+      "change_percent": 1.45,
       "is_incomplete_session": false
     },
     "DOW": {
       "name": "Dow Jones",
-      "date": "2026-11-27",
-      "close": 50774.94,
-      "previous_close": 50182.95,
-      "change": 591.99,
-      "change_percent": 1.18,
+      "date": "2026-11-30",
+      "close": 50823.73,
+      "previous_close": 50774.94,
+      "change": 48.79,
+      "change_percent": 0.1,
       "is_incomplete_session": false
     },
     "VIX": {
       "name": "VIX",
-      "date": "2026-11-27",
-      "close": 23.81,
-      "previous_close": 26.8,
-      "change": -2.99,
-      "change_percent": -11.16,
+      "date": "2026-12-01",
+      "close": 21.37,
+      "previous_close": 21.96,
+      "change": -0.59,
+      "change_percent": -2.69,
       "is_incomplete_session": false
     }
   },
   "korea_market": {
     "KOSPI": {
       "name": "코스피",
-      "date": "2026-11-27",
-      "close": 4915.68,
-      "previous_close": 4711.21,
-      "change": 204.47,
-      "change_percent": 4.34,
-      "is_incomplete_session": true
+      "date": "2026-12-01",
+      "close": 5284.58,
+      "previous_close": 5221.17,
+      "change": 63.41,
+      "change_percent": 1.21,
+      "is_incomplete_session": false
     },
     "KOSDAQ": {
       "name": "코스닥",
-      "date": "2026-11-27",
-      "close": 708.99,
-      "previous_close": 655.71,
-      "change": 53.28,
-      "change_percent": 8.13,
-      "is_incomplete_session": true
+      "date": "2026-12-01",
+      "close": 731.72,
+      "previous_close": 736.55,
+      "change": -4.83,
+      "change_percent": -0.66,
+      "is_incomplete_session": false
     },
     "investor_flow": {
       "KOSPI": {
-        "date": "2026-11-27",
+        "date": "2026-12-01",
         "data": {
-          "개인": -1791565484804,
-          "외국인": 1167485268839,
-          "기관합계": 219002848678,
-          "기타법인": 410106857257
+          "개인": -1389840690922,
+          "외국인": 970429273944,
+          "기관합계": -441808317548,
+          "기타법인": 869575458403
         },
         "unit": "원",
         "source": "krx"
       },
       "KOSDAQ": {
-        "date": "2026-11-27",
+        "date": "2026-12-01",
         "data": {
-          "개인": -882831331804,
-          "외국인": 300049657327,
-          "기관합계": 589497185225,
-          "기타법인": -2038505979
+          "개인": -43400741535,
+          "외국인": 149680604378,
+          "기관합계": -103685256407,
+          "기타법인": -2235176584
         },
         "unit": "원",
         "source": "krx"
       }
     },
     "top_net_purchases": {
-      "date": "2026-11-27",
+      "date": "2026-12-01",
       "unit": "원",
       "top_n": 5,
       "KOSPI": {
@@ -91,110 +91,110 @@
             {
               "ticker": "005930",
               "name": "삼성전자",
-              "amount": 453449389000
+              "amount": 600379864800
             },
             {
               "ticker": "000660",
               "name": "SK하이닉스",
-              "amount": 400482072000
+              "amount": 149076903000
             },
             {
               "ticker": "009150",
               "name": "삼성전기",
-              "amount": 42921621500
+              "amount": 106022200500
             },
             {
-              "ticker": "402340",
-              "name": "SK스퀘어",
-              "amount": 26952727500
+              "ticker": "005935",
+              "name": "삼성전자우",
+              "amount": 49289343800
             },
             {
-              "ticker": "042700",
-              "name": "한미반도체",
-              "amount": 25612367450
+              "ticker": "105560",
+              "name": "KB금융",
+              "amount": 27022426600
             }
           ],
           "sell": [
             {
-              "ticker": "278470",
-              "name": "에이피알",
-              "amount": -78004092750
+              "ticker": "402340",
+              "name": "SK스퀘어",
+              "amount": -28450945000
+            },
+            {
+              "ticker": "012330",
+              "name": "현대모비스",
+              "amount": -16486447000
             },
             {
               "ticker": "039490",
               "name": "키움증권",
-              "amount": -30276985250
+              "amount": -15323293000
             },
             {
-              "ticker": "006800",
-              "name": "미래에셋증권",
-              "amount": -13572416475
+              "ticker": "078930",
+              "name": "GS",
+              "amount": -11648811200
             },
             {
-              "ticker": "033780",
-              "name": "KT&G",
-              "amount": -13062468700
-            },
-            {
-              "ticker": "326030",
-              "name": "SK바이오팜",
-              "amount": -11567389850
+              "ticker": "034020",
+              "name": "두산에너빌리티",
+              "amount": -10914334425
             }
           ]
         },
         "기관합계": {
           "buy": [
             {
-              "ticker": "005930",
-              "name": "삼성전자",
-              "amount": 86709697600
+              "ticker": "402340",
+              "name": "SK스퀘어",
+              "amount": 100794175500
+            },
+            {
+              "ticker": "009150",
+              "name": "삼성전기",
+              "amount": 89734279500
             },
             {
               "ticker": "006400",
               "name": "삼성SDI",
-              "amount": 72212649750
+              "amount": 41408248750
             },
             {
-              "ticker": "326030",
-              "name": "SK바이오팜",
-              "amount": 37613116300
+              "ticker": "010120",
+              "name": "LS ELECTRIC",
+              "amount": 26766993800
             },
             {
-              "ticker": "066570",
-              "name": "LG전자",
-              "amount": 31059754150
-            },
-            {
-              "ticker": "039490",
-              "name": "키움증권",
-              "amount": 29747643500
+              "ticker": "007660",
+              "name": "이수페타시스",
+              "amount": 25654214550
             }
           ],
           "sell": [
             {
               "ticker": "000660",
               "name": "SK하이닉스",
-              "amount": -258053554500
+              "amount": -591511112000
             },
             {
-              "ticker": "105560",
-              "name": "KB금융",
-              "amount": -26118282900
+              "ticker": "207940",
+              "name": "삼성바이오로직스",
+              "amount": -58187184000
             },
             {
-              "ticker": "055550",
-              "name": "신한지주",
-              "amount": -13744837650
+              "ticker": "005930",
+              "name": "삼성전자",
+              "amount": -42189360100
             },
             {
-              "ticker": "192820",
-              "name": "코스맥스",
-              "amount": -13589771000
+              "ticker": "028050",
+              "name": "삼성E&A",
+              "amount": -32244230100
             },
             {
-              "ticker": "033780",
-              "name": "KT&G",
-              "amount": -8262911650
+              "ticker": "003230",
+              "name": "삼양식품",
+              "amount": -21209283500
             }
           ]
         }
@@ -203,215 +203,215 @@
         "외국인": {
           "buy": [
             {
-              "ticker": "036930",
-              "name": "주성엔지니어링",
-              "amount": 49582767750
+              "ticker": "108490",
+              "name": "로보티즈",
+              "amount": 24944993500
             },
             {
-              "ticker": "086520",
-              "name": "에코프로",
-              "amount": 15600455700
+              "ticker": "277810",
+              "name": "레인보우로보틱스",
+              "amount": 22902548500
             },
             {
-              "ticker": "403870",
-              "name": "HPSP",
-              "amount": 12298161900
+              "ticker": "222800",
+              "name": "심텍",
+              "amount": 19962964900
             },
             {
-              "ticker": "080220",
-              "name": "제주반도체",
-              "amount": 12281118375
+              "ticker": "053800",
+              "name": "안랩",
+              "amount": 14247283100
             },
             {
-              "ticker": "178320",
-              "name": "서진시스템",
-              "amount": 11360208575
+              "ticker": "456010",
+              "name": "아이씨티케이",
+              "amount": 13698324775
             }
           ],
           "sell": [
             {
-              "ticker": "141080",
-              "name": "리가켐바이오",
-              "amount": -13979957750
+              "ticker": "263860",
+              "name": "지니언스",
+              "amount": -11398503625
+            },
+            {
+              "ticker": "031980",
+              "name": "피에스케이홀딩스",
+              "amount": -11390012650
+            },
+            {
+              "ticker": "178320",
+              "name": "서진시스템",
+              "amount": -10984482925
+            },
+            {
+              "ticker": "328130",
+              "name": "루닛",
+              "amount": -7949278240
             },
             {
               "ticker": "298380",
               "name": "에이비엘바이오",
-              "amount": -13974914425
-            },
-            {
-              "ticker": "226950",
-              "name": "올릭스",
-              "amount": -12639565750
-            },
-            {
-              "ticker": "218410",
-              "name": "RFHIC",
-              "amount": -8087956600
-            },
-            {
-              "ticker": "041510",
-              "name": "에스엠",
-              "amount": -6782473100
+              "amount": -5934403500
             }
           ]
         },
         "기관합계": {
           "buy": [
             {
-              "ticker": "277810",
-              "name": "레인보우로보틱스",
-              "amount": 34277709500
+              "ticker": "031980",
+              "name": "피에스케이홀딩스",
+              "amount": 13562503900
             },
             {
-              "ticker": "196170",
-              "name": "알테오젠",
-              "amount": 33327520850
+              "ticker": "131290",
+              "name": "티에스이",
+              "amount": 10556051750
             },
             {
-              "ticker": "108490",
-              "name": "로보티즈",
-              "amount": 29013526750
+              "ticker": "121600",
+              "name": "나노신소재",
+              "amount": 9652127750
             },
             {
-              "ticker": "086520",
-              "name": "에코프로",
-              "amount": 25557853900
+              "ticker": "356680",
+              "name": "엑스게이트",
+              "amount": 6656178225
             },
             {
-              "ticker": "036930",
-              "name": "주성엔지니어링",
-              "amount": 20977980800
+              "ticker": "078600",
+              "name": "대주전자재료",
+              "amount": 6093144750
             }
           ],
           "sell": [
             {
-              "ticker": "241710",
-              "name": "코스메카코리아",
-              "amount": -6042296600
+              "ticker": "108490",
+              "name": "로보티즈",
+              "amount": -20863520000
             },
             {
-              "ticker": "089970",
-              "name": "브이엠",
-              "amount": -3598724150
+              "ticker": "214450",
+              "name": "파마리서치",
+              "amount": -13732103250
             },
             {
-              "ticker": "086450",
-              "name": "동국제약",
-              "amount": -3140891550
+              "ticker": "196170",
+              "name": "알테오젠",
+              "amount": -8698953600
             },
             {
-              "ticker": "144960",
-              "name": "뉴파워프라즈마",
-              "amount": -2409555110
+              "ticker": "039030",
+              "name": "이오테크닉스",
+              "amount": -8140914750
             },
             {
-              "ticker": "089890",
-              "name": "코세스",
-              "amount": -2205533300
+              "ticker": "328130",
+              "name": "루닛",
+              "amount": -7990021910
             }
           ]
         }
       }
     },
     "sector_performance": {
-      "date": "2026-11-27",
+      "date": "2026-12-01",
       "sectors": [
         {
-          "name": "증권",
-          "change_percent": 11.43
-        },
-        {
-          "name": "의료·정밀기기",
-          "change_percent": 8.55
+          "name": "보험",
+          "change_percent": 3.91
         },
         {
           "name": "기계·장비",
-          "change_percent": 7.39
-        },
-        {
-          "name": "건설",
-          "change_percent": 5.53
-        },
-        {
-          "name": "금속",
-          "change_percent": 5.25
-        },
-        {
-          "name": "전기전자",
-          "change_percent": 5.16
-        },
-        {
-          "name": "제조",
-          "change_percent": 4.74
-        },
-        {
-          "name": "운송장비·부품",
-          "change_percent": 4.2
-        },
-        {
-          "name": "IT 서비스",
-          "change_percent": 3.68
+          "change_percent": 3.1
         },
         {
           "name": "금융",
-          "change_percent": 3.61
+          "change_percent": 2.34
         },
         {
-          "name": "보험",
-          "change_percent": 3.33
+          "name": "건설",
+          "change_percent": 1.86
+        },
+        {
+          "name": "전기전자",
+          "change_percent": 1.38
         },
         {
           "name": "유통",
-          "change_percent": 2.98
-        },
-        {
-          "name": "종이·목재",
-          "change_percent": 2.97
+          "change_percent": 1.24
         },
         {
           "name": "화학",
-          "change_percent": 2.79
+          "change_percent": 1.17
         },
         {
-          "name": "비금속",
-          "change_percent": 2.75
-        },
-        {
-          "name": "일반서비스",
-          "change_percent": 2.72
-        },
-        {
-          "name": "제약",
-          "change_percent": 2.08
-        },
-        {
-          "name": "전기·가스",
-          "change_percent": 1.99
-        },
-        {
-          "name": "부동산",
-          "change_percent": 1.92
-        },
-        {
-          "name": "운송·창고",
-          "change_percent": 1.54
-        },
-        {
-          "name": "오락·문화",
+          "name": "제조",
           "change_percent": 1.14
         },
         {
-          "name": "섬유·의류",
-          "change_percent": 0.81
+          "name": "증권",
+          "change_percent": 0.82
+        },
+        {
+          "name": "금속",
+          "change_percent": 0.73
+        },
+        {
+          "name": "전기·가스",
+          "change_percent": 0.52
+        },
+        {
+          "name": "운송장비·부품",
+          "change_percent": 0.39
+        },
+        {
+          "name": "IT 서비스",
+          "change_percent": 0.26
+        },
+        {
+          "name": "부동산",
+          "change_percent": 0.1
+        },
+        {
+          "name": "종이·목재",
+          "change_percent": 0.0
+        },
+        {
+          "name": "비금속",
+          "change_percent": -0.36
+        },
+        {
+          "name": "의료·정밀기기",
+          "change_percent": -0.36
+        },
+        {
+          "name": "운송·창고",
+          "change_percent": -0.73
         },
         {
           "name": "통신",
-          "change_percent": -0.8
+          "change_percent": -0.75
         },
         {
           "name": "음식료·담배",
-          "change_percent": -1.38
+          "change_percent": -1.15
+        },
+        {
+          "name": "제약",
+          "change_percent": -1.33
+        },
+        {
+          "name": "일반서비스",
+          "change_percent": -1.35
+        },
+        {
+          "name": "섬유·의류",
+          "change_percent": -1.43
+        },
+        {
+          "name": "오락·문화",
+          "change_percent": -3.22
         }
       ]
     }
@@ -419,61 +419,61 @@
   "exchange_rate": {
     "USD_KRW": {
       "name": "원/달러 환율",
-      "date": "2026-11-30",
-      "close": 1334.26,
-      "previous_close": 1343.53,
-      "change": -9.27,
-      "change_percent": -0.69,
+      "date": "2026-12-01",
+      "close": 1325.88,
+      "previous_close": 1331.47,
+      "change": -5.59,
+      "change_percent": -0.42,
       "is_incomplete_session": false
     }
   },
   "bond_market": {
     "US10Y": {
       "name": "미국 10년물 국채금리",
-      "date": "2026-11-27",
-      "close": 4.936,
-      "previous_close": 4.848,
-      "change": 0.088,
-      "change_percent": 1.82,
+      "date": "2026-11-30",
+      "close": 4.923,
+      "previous_close": 4.936,
+      "change": -0.013,
+      "change_percent": -0.26,
       "is_incomplete_session": false
     },
     "US2Y": {
       "name": "미국 2년물 국채금리",
-      "date": "2026-11-25",
-      "close": 4.61,
-      "previous_close": 4.63,
-      "change": -0.02,
-      "change_percent": -0.43,
+      "date": "2026-11-27",
+      "close": 4.69,
+      "previous_close": 4.61,
+      "change": 0.08,
+      "change_percent": 1.74,
       "is_previous_day": true,
-      "note": "FRED 발표 지연으로 2026-11-25 기준(하루 전) 데이터"
+      "note": "FRED 발표 지연으로 2026-11-27 기준(하루 전) 데이터"
     }
   },
   "commodities": {
     "WTI": {
       "name": "WTI 원유",
-      "date": "2026-11-29",
-      "close": 83.4,
-      "previous_close": 83.08,
-      "change": 0.32,
-      "change_percent": 0.39,
+      "date": "2026-12-01",
+      "close": 83.45,
+      "previous_close": 82.4,
+      "change": 1.05,
+      "change_percent": 1.27,
       "is_incomplete_session": false
     },
     "BRENT": {
       "name": "브렌트유",
-      "date": "2026-11-29",
-      "close": 91.09,
-      "previous_close": 95.44,
-      "change": -4.35,
-      "change_percent": -4.56,
+      "date": "2026-12-01",
+      "close": 89.27,
+      "previous_close": 95.66,
+      "change": -6.39,
+      "change_percent": -6.68,
       "is_incomplete_session": false
     },
     "GOLD": {
       "name": "금",
-      "date": "2026-11-29",
-      "close": 3690.6,
-      "previous_close": 3639.6,
-      "change": 51.0,
-      "change_percent": 1.4,
+      "date": "2026-12-01",
+      "close": 3673.4,
+      "previous_close": 3665.8,
+      "change": 7.6,
+      "change_percent": 0.21,
       "is_incomplete_session": false
     }
   }
